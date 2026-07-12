@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omas Apfelkuchen – Das perfekte Rezept</title>
+<meta name="description" content="Das saftigste Apfelkuchen-Rezept mit Streuseln: Schritt-für-Schritt-Anleitung, interaktiver Portionsrechner, druckbare Einkaufsliste und bewährte Tipps.">
+<meta name="theme-color" content="#c0392b">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Omas Apfelkuchen – Das perfekte Rezept">
+<meta property="og:description" content="Knuspriger Mürbeteig, zimtige Äpfel, goldene Streusel. Das Familienrezept mit Portionsrechner und Schritt-für-Schritt-Anleitung.">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%8E%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress-bar" aria-hidden="true"></div>
+
+<header class="hero">
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <nav class="navbar" id="navbar">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" class="logo-icon" aria-hidden="true"><path d="M12 21c-4.2 0-7.5-4.2-7.5-8.4 0-3.2 2.1-5.3 4.7-5.3 1 0 1.9.3 2.8 1 .9-.7 1.8-1 2.8-1 2.6 0 4.7 2.1 4.7 5.3 0 4.2-3.3 8.4-7.5 8.4z" fill="var(--apple-red)"/><path d="M12 8.3V5.8" stroke="var(--brown)" stroke-width="1.4" stroke-linecap="round"/><path d="M12 6.1c1.1-1.3 2.7-1.6 3.8-1" stroke="var(--apple-green)" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+      Omas Apfelkuchen
+    </div>
+    <ul class="nav-links">
+      <li><a href="../../" class="back-link">← Portfolio</a></li>
+      <li><a href="#zutaten">Zutaten</a></li>
+      <li><a href="#zubereitung">Zubereitung</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#tipps">Tipps</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero-inner">
+    <div class="hero-content">
+      <span class="badge">★★★★★ Familienrezept seit Generationen</span>
+      <h1>Der saftigste<br>Apfelkuchen</h1>
+      <p>Knuspriger Mürbeteig, zimtige Äpfel und goldene Streusel – so schmeckt Kindheit.</p>
+      <div class="hero-actions">
+        <a href="#zutaten" class="btn btn-primary">Zum Rezept</a>
+        <button id="print-btn" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" class="btn-icon" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/></svg>
+          Rezept drucken
+        </button>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-item">
+          <span class="meta-icon">⏱️</span>
+          <div><strong>20 Min.</strong><br>Vorbereitung</div>
+        </div>
+        <div class="meta-item">
+          <span class="meta-icon">🔥</span>
+          <div><strong>45 Min.</strong><br>Backzeit</div>
+        </div>
+        <div class="meta-item">
+          <span class="meta-icon">🍰</span>
+          <div><strong>12 Stücke</strong><br>Ergiebigkeit</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="tilt-scene" id="hero-tilt">
+      <svg viewBox="0 0 420 420" class="hero-illustration">
+        <ellipse cx="210" cy="330" rx="160" ry="24" fill="#00000012"/>
+        <circle cx="210" cy="230" r="165" fill="#fffdf8" stroke="#eadfca" stroke-width="3"/>
+        <circle cx="210" cy="230" r="140" fill="url(#pieGradient)"/>
+        <defs>
+          <radialGradient id="pieGradient" cx="35%" cy="30%" r="75%">
+            <stop offset="0%" stop-color="#e8b768"/>
+            <stop offset="55%" stop-color="#d9a441"/>
+            <stop offset="100%" stop-color="#b5651d"/>
+          </radialGradient>
+        </defs>
+        <g fill="#96501a" opacity="0.55">
+          <ellipse cx="160" cy="170" rx="7" ry="5" transform="rotate(20 160 170)"/>
+          <ellipse cx="200" cy="150" rx="6" ry="4" transform="rotate(-10 200 150)"/>
+          <ellipse cx="250" cy="165" rx="8" ry="5" transform="rotate(35 250 165)"/>
+          <ellipse cx="285" cy="210" rx="6" ry="4" transform="rotate(-15 285 210)"/>
+          <ellipse cx="140" cy="220" rx="7" ry="5" transform="rotate(5 140 220)"/>
+          <ellipse cx="175" cy="270" rx="6" ry="4" transform="rotate(25 175 270)"/>
+          <ellipse cx="230" cy="290" rx="8" ry="5" transform="rotate(-20 230 290)"/>
+          <ellipse cx="270" cy="250" rx="6" ry="4" transform="rotate(10 270 250)"/>
+          <ellipse cx="210" cy="230" rx="7" ry="5" transform="rotate(-30 210 230)"/>
+          <ellipse cx="310" cy="240" rx="6" ry="4" transform="rotate(15 310 240)"/>
+          <ellipse cx="185" cy="195" rx="6" ry="4" transform="rotate(40 185 195)"/>
+          <ellipse cx="245" cy="220" rx="7" ry="5" transform="rotate(-5 245 220)"/>
+        </g>
+        <g transform="translate(70 300) rotate(-18)">
+          <ellipse cx="26" cy="22" rx="30" ry="34" fill="var(--apple-red)"/>
+          <ellipse cx="15" cy="10" rx="10" ry="14" fill="#ffffff" opacity="0.12"/>
+          <path d="M26 -10V-20" stroke="#5a3a20" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M26 -16c3-4 8-5 11-3" stroke="var(--apple-green)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+        </g>
+        <g transform="translate(320 300) rotate(12)">
+          <ellipse cx="0" cy="10" rx="24" ry="26" fill="#8fae66"/>
+          <path d="M0 -16V-24" stroke="#5a3a20" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M0 -22c3-4 8-5 11-3" stroke="var(--apple-red)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+        </g>
+        <g transform="translate(120 95) rotate(-8)">
+          <rect x="-6" y="-40" width="12" height="80" rx="6" fill="#8a5a34"/>
+          <path d="M-4 -34C4 -30 -4 -22 4 -18S-4 -6 4 -2 -4 6 4 10" stroke="#5a3a20" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+        </g>
+        <g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.75">
+          <path d="M300 90c6-14-6-18 0-32"/>
+          <path d="M320 100c6-14-6-18 0-32"/>
+          <path d="M340 92c6-14-6-18 0-32"/>
+        </g>
+      </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section id="zutaten" class="section">
+    <span class="eyebrow">Was du brauchst</span>
+    <h2>Zutaten</h2>
+
+    <div class="servings-control">
+      <span>Portionen anpassen:</span>
+      <button id="decrease" aria-label="Weniger Portionen">−</button>
+      <span id="servings-count">12</span>
+      <button id="increase" aria-label="Mehr Portionen">+</button>
+    </div>
+
+    <div class="ingredients-grid">
+      <div class="ingredient-card reveal tilt">
+        <div class="card-header">
+          <span class="icon-badge badge-brown">
+            <svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="4" rx="2" fill="#fff"/><rect x="1" y="9" width="3" height="6" rx="1.5" fill="#fff"/><rect x="20" y="9" width="3" height="6" rx="1.5" fill="#fff"/></svg>
+          </span>
+          <h3>Für den Teig</h3>
+        </div>
+        <ul class="ingredient-list">
+          <li><label><input type="checkbox"><span><span class="amount" data-base="300">300</span> g Mehl</span></label></li>
+          <li><label><input type="checkbox"><span><span class="amount" data-base="150">150</span> g kalte Butter</span></label></li>
+          <li><label><input type="checkbox"><span><span class="amount" data-base="100">100</span> g Zucker</span></label></li>
+          <li><label><input type="checkbox"><span>1 Ei</span></label></li>
+          <li><label><input type="checkbox"><span>1 Prise Salz</span></label></li>
+          <li><label><input type="checkbox"><span>1 TL Backpulver</span></label></li>
+        </ul>
+      </div>
+
+      <div class="ingredient-card reveal tilt">
+        <div class="card-header">
+          <span class="icon-badge badge-red">
+            <svg viewBox="0 0 24 24"><path d="M12 20c-3.6 0-6.5-3.7-6.5-7.3 0-2.7 1.8-4.6 4-4.6.9 0 1.7.3 2.5.9.8-.6 1.6-.9 2.5-.9 2.2 0 4 1.9 4 4.6 0 3.6-2.9 7.3-6.5 7.3z" fill="#fff"/><path d="M12 8.6V6.3" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/><path d="M12 6.6c1-1.2 2.4-1.4 3.4-.9" stroke="#fff" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+          </span>
+          <h3>Für die Füllung</h3>
+        </div>
+        <ul class="ingredient-list">
+          <li><label><input type="checkbox"><span><span class="amount" data-base="1.5">1,5</span> kg Äpfel (z. B. Boskoop)</span></label></li>
+          <li><label><input type="checkbox"><span><span class="amount" data-base="2">2</span> TL Zimt</span></label></li>
+          <li><label><input type="checkbox"><span><span class="amount" data-base="50">50</span> g Zucker</span></label></li>
+          <li><label><input type="checkbox"><span>Saft einer halben Zitrone</span></label></li>
+          <li><label><input type="checkbox"><span><span class="amount" data-base="50">50</span> g Rosinen (optional)</span></label></li>
+        </ul>
+      </div>
+
+      <div class="ingredient-card reveal tilt">
+        <div class="card-header">
+          <span class="icon-badge badge-gold">
+            <svg viewBox="0 0 24 24"><path d="M4.5 11h15l-1.4 6.8a2 2 0 0 1-2 1.6H7.9a2 2 0 0 1-2-1.6z" fill="#fff"/><circle cx="9" cy="8" r="1.1" fill="#fff"/><circle cx="12.5" cy="6" r="1.1" fill="#fff"/><circle cx="16" cy="8" r="1.1" fill="#fff"/></svg>
+          </span>
+          <h3>Für die Streusel</h3>
+        </div>
+        <ul class="ingredient-list">
+          <li><label><input type="checkbox"><span><span class="amount" data-base="150">150</span> g Mehl</span></label></li>
+          <li><label><input type="checkbox"><span><span class="amount" data-base="100">100</span> g Butter, weich</span></label></li>
+          <li><label><input type="checkbox"><span><span class="amount" data-base="80">80</span> g Zucker</span></label></li>
+          <li><label><input type="checkbox"><span>1 Prise Vanillezucker</span></label></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="zubereitung" class="section alt">
+    <span class="eyebrow">So wird's gemacht</span>
+    <h2>Zubereitung</h2>
+    <ol class="steps">
+      <li class="reveal">
+        <div class="step-number">1</div>
+        <div class="step-text">
+          <h3><svg viewBox="0 0 24 24" class="step-icon"><path d="M5 4h14l-1.5 6a6 6 0 0 1-11 0z"/><path d="M9 4c0-1.5 1.3-2.5 3-2.5s3 1 3 2.5" stroke-linecap="round"/></svg>Teig vorbereiten</h3>
+          <p>Mehl, Zucker, Salz und Backpulver vermischen. Kalte Butter in Stücken sowie das Ei dazugeben und alles zügig zu einem glatten Mürbeteig verkneten. In Frischhaltefolie wickeln und für 30 Minuten kalt stellen.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="step-number">2</div>
+        <div class="step-text">
+          <h3><svg viewBox="0 0 24 24" class="step-icon"><path d="M12 20c-3.6 0-6.5-3.7-6.5-7.3 0-2.7 1.8-4.6 4-4.6.9 0 1.7.3 2.5.9.8-.6 1.6-.9 2.5-.9 2.2 0 4 1.9 4 4.6 0 3.6-2.9 7.3-6.5 7.3z"/><path d="M12 8.6V6.3M12 6.6c1-1.2 2.4-1.4 3.4-.9" stroke-linecap="round"/><path d="M17 16l4-4" stroke-linecap="round"/></svg>Äpfel vorbereiten</h3>
+          <p>Äpfel schälen, entkernen und in dünne Spalten schneiden. Mit Zitronensaft beträufeln, damit sie nicht braun werden, und mit Zimt, Zucker und Rosinen vermengen.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="step-number">3</div>
+        <div class="step-text">
+          <h3><svg viewBox="0 0 24 24" class="step-icon"><path d="M4.5 11h15l-1.4 6.8a2 2 0 0 1-2 1.6H7.9a2 2 0 0 1-2-1.6z"/><circle cx="9" cy="8" r="1"/><circle cx="12.5" cy="6" r="1"/><circle cx="16" cy="8" r="1"/></svg>Streusel herstellen</h3>
+          <p>Mehl, weiche Butter, Zucker und Vanillezucker mit den Fingern zu groben Streuseln verreiben. Kalt stellen, bis sie gebraucht werden.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="step-number">4</div>
+        <div class="step-text">
+          <h3><svg viewBox="0 0 24 24" class="step-icon"><circle cx="12" cy="13" r="8"/><rect x="9" y="3" width="6" height="3" rx="1"/></svg>Kuchen zusammensetzen</h3>
+          <p>Backofen auf 180 °C Ober-/Unterhitze vorheizen. Teig ausrollen und in eine gefettete Springform (26 cm) legen, dabei einen kleinen Rand hochziehen. Apfelmischung gleichmäßig darauf verteilen und mit den Streuseln bedecken.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="step-number">5</div>
+        <div class="step-text">
+          <h3><svg viewBox="0 0 24 24" class="step-icon"><path d="M12 3c1.5 2.5-1 3.5-1 6a3 3 0 0 0 6 0c0-1.2-.6-1.8-1-2.5 1.8.8 3 3 3 5.5a6 6 0 0 1-12 0c0-4 3-6.5 5-9z"/></svg>Backen</h3>
+          <p>Den Kuchen ca. 45–50 Minuten goldbraun backen. Mit einem Zahnstocher die Garprobe machen. Vor dem Anschneiden vollständig auskühlen lassen.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="step-number">6</div>
+        <div class="step-text">
+          <h3><svg viewBox="0 0 24 24" class="step-icon"><path d="M4 11l8-7 8 7"/><path d="M4 11l8 9 8-9"/><path d="M4 11h16"/></svg>Servieren</h3>
+          <p>Mit Puderzucker bestäuben und nach Belieben mit Sahne oder Vanilleeis servieren. Guten Appetit!</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="galerie" class="section">
+    <span class="eyebrow">Zum Anbeißen</span>
+    <h2>So gelingt er</h2>
+    <div class="gallery-grid">
+
+      <figure class="gallery-card reveal">
+        <svg viewBox="0 0 320 240" class="gallery-illustration">
+          <rect width="320" height="240" fill="#fdf6ec"/>
+          <ellipse cx="160" cy="120" rx="98" ry="98" fill="#fffdf8" stroke="#eadfca" stroke-width="3"/>
+          <circle cx="160" cy="120" r="82" fill="url(#g1)"/>
+          <defs>
+            <radialGradient id="g1" cx="35%" cy="30%" r="75%">
+              <stop offset="0%" stop-color="#e8b768"/>
+              <stop offset="55%" stop-color="#d9a441"/>
+              <stop offset="100%" stop-color="#b5651d"/>
+            </radialGradient>
+          </defs>
+          <g fill="#96501a" opacity="0.55">
+            <ellipse cx="130" cy="80" rx="5" ry="3.5" transform="rotate(20 130 80)"/>
+            <ellipse cx="160" cy="65" rx="4.5" ry="3" transform="rotate(-10 160 65)"/>
+            <ellipse cx="195" cy="78" rx="5.5" ry="3.5" transform="rotate(35 195 78)"/>
+            <ellipse cx="210" cy="115" rx="4.5" ry="3" transform="rotate(-15 210 115)"/>
+            <ellipse cx="115" cy="115" rx="5" ry="3.5" transform="rotate(5 115 115)"/>
+            <ellipse cx="140" cy="160" rx="4.5" ry="3" transform="rotate(25 140 160)"/>
+            <ellipse cx="180" cy="172" rx="5.5" ry="3.5" transform="rotate(-20 180 172)"/>
+            <ellipse cx="205" cy="150" rx="4.5" ry="3" transform="rotate(10 205 150)"/>
+            <ellipse cx="160" cy="120" rx="5" ry="3.5" transform="rotate(-30 160 120)"/>
+            <ellipse cx="145" cy="95" rx="4.5" ry="3" transform="rotate(40 145 95)"/>
+          </g>
+        </svg>
+        <figcaption><h3>Frisch aus dem Ofen</h3><p>Goldbraune Streusel, verlockend duftend.</p></figcaption>
+      </figure>
+
+      <figure class="gallery-card reveal">
+        <svg viewBox="0 0 320 240" class="gallery-illustration">
+          <rect width="320" height="240" fill="#f5ead6"/>
+          <path d="M160 40 L230 200 A90 90 0 0 1 90 200 Z" fill="#eadfca"/>
+          <clipPath id="sliceClip"><path d="M160 40 L230 200 A90 90 0 0 1 90 200 Z"/></clipPath>
+          <g clip-path="url(#sliceClip)">
+            <rect x="70" y="175" width="180" height="40" fill="#c99a56"/>
+            <rect x="70" y="150" width="180" height="30" fill="#e8b768"/>
+            <rect x="70" y="128" width="180" height="26" fill="#c0392b" opacity="0.75"/>
+            <rect x="70" y="108" width="180" height="24" fill="#d9683f" opacity="0.8"/>
+            <rect x="70" y="88" width="180" height="24" fill="#c0392b" opacity="0.7"/>
+            <rect x="60" y="60" width="200" height="32" fill="#d9a441"/>
+            <circle cx="120" cy="72" r="4" fill="#96501a" opacity="0.6"/>
+            <circle cx="150" cy="66" r="3.5" fill="#96501a" opacity="0.6"/>
+            <circle cx="180" cy="74" r="4" fill="#96501a" opacity="0.6"/>
+            <circle cx="205" cy="68" r="3.5" fill="#96501a" opacity="0.6"/>
+          </g>
+          <path d="M160 40 L230 200 A90 90 0 0 1 90 200 Z" fill="none" stroke="#b5651d" stroke-width="3"/>
+        </svg>
+        <figcaption><h3>Saftige Füllung</h3><p>Zarte Apfelspalten unter knusprigen Streuseln.</p></figcaption>
+      </figure>
+
+      <figure class="gallery-card reveal">
+        <svg viewBox="0 0 320 240" class="gallery-illustration">
+          <rect width="320" height="240" fill="#fdf6ec"/>
+          <g opacity="0.5" fill="#eadfca">
+            <circle cx="30" cy="30" r="2"/><circle cx="70" cy="30" r="2"/><circle cx="110" cy="30" r="2"/><circle cx="150" cy="30" r="2"/><circle cx="190" cy="30" r="2"/><circle cx="230" cy="30" r="2"/><circle cx="270" cy="30" r="2"/><circle cx="310" cy="30" r="2"/>
+            <circle cx="30" cy="70" r="2"/><circle cx="70" cy="70" r="2"/><circle cx="110" cy="70" r="2"/><circle cx="150" cy="70" r="2"/><circle cx="190" cy="70" r="2"/><circle cx="230" cy="70" r="2"/><circle cx="270" cy="70" r="2"/><circle cx="310" cy="70" r="2"/>
+          </g>
+          <g transform="translate(80 130) rotate(-15)">
+            <ellipse cx="20" cy="17" rx="22" ry="25" fill="#c0392b"/>
+            <path d="M20 -8V-15" stroke="#5a3a20" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(150 145) rotate(10)">
+            <ellipse cx="0" cy="8" rx="19" ry="21" fill="#8fae66"/>
+            <path d="M0 -13V-20" stroke="#5a3a20" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(215 125) rotate(-25)">
+            <rect x="-5" y="-32" width="10" height="64" rx="5" fill="#8a5a34"/>
+            <path d="M-3 -28C3 -24 -3 -18 3 -14S-3 -4 3 0" stroke="#5a3a20" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(255 155)">
+            <ellipse cx="0" cy="0" rx="16" ry="20" fill="#fffdf8" stroke="#eadfca" stroke-width="2"/>
+          </g>
+          <g transform="translate(110 185)">
+            <ellipse cx="0" cy="0" rx="26" ry="10" fill="#fdfaf3" stroke="#eadfca" stroke-width="2"/>
+          </g>
+        </svg>
+        <figcaption><h3>Zutaten bereit</h3><p>Äpfel, Zimt und Butter – einfach &amp; ehrlich.</p></figcaption>
+      </figure>
+
+      <figure class="gallery-card reveal">
+        <svg viewBox="0 0 320 240" class="gallery-illustration">
+          <rect width="320" height="240" fill="#f5ead6"/>
+          <ellipse cx="160" cy="150" rx="110" ry="40" fill="#fffdf8" stroke="#eadfca" stroke-width="3"/>
+          <ellipse cx="160" cy="146" rx="94" ry="32" fill="#fdf6ec"/>
+          <path d="M140 120 L185 205 A45 45 0 0 1 100 205 Z" fill="#eadfca" transform="translate(0 -25)"/>
+          <clipPath id="plateSlice"><path d="M140 120 L185 205 A45 45 0 0 1 100 205 Z" transform="translate(0 -25)"/></clipPath>
+          <g clip-path="url(#plateSlice)">
+            <rect x="90" y="150" width="110" height="40" fill="#c99a56"/>
+            <rect x="90" y="130" width="110" height="24" fill="#c0392b" opacity="0.75"/>
+            <rect x="90" y="110" width="110" height="22" fill="#d9a441"/>
+          </g>
+          <g fill="#fff" opacity="0.85">
+            <circle cx="120" cy="98" r="2"/><circle cx="135" cy="92" r="2"/><circle cx="150" cy="99" r="2"/><circle cx="165" cy="90" r="2"/><circle cx="128" cy="105" r="1.5"/>
+          </g>
+          <g transform="translate(225 145) rotate(20)">
+            <rect x="-3" y="-10" width="6" height="55" rx="3" fill="#c7c7c7"/>
+            <path d="M-8 -35v14M-3 -38v17M3 -38v17M8 -35v14" stroke="#c7c7c7" stroke-width="3" stroke-linecap="round"/>
+            <path d="M-8 -21c0 6 16 6 16 0" stroke="#c7c7c7" stroke-width="3" fill="none"/>
+          </g>
+        </svg>
+        <figcaption><h3>Perfekt serviert</h3><p>Mit Puderzucker &amp; einer Gabel bereit.</p></figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+  <section id="tipps" class="section alt">
+    <span class="eyebrow">Damit er garantiert gelingt</span>
+    <h2>Tipps &amp; Variationen</h2>
+    <div class="tips-grid">
+      <div class="tip-card reveal tilt">
+        <span class="icon-badge badge-red badge-lg">
+          <svg viewBox="0 0 24 24"><path d="M12 20c-3.6 0-6.5-3.7-6.5-7.3 0-2.7 1.8-4.6 4-4.6.9 0 1.7.3 2.5.9.8-.6 1.6-.9 2.5-.9 2.2 0 4 1.9 4 4.6 0 3.6-2.9 7.3-6.5 7.3z" fill="#fff"/></svg>
+        </span>
+        <h3>Die richtigen Äpfel</h3>
+        <p>Säuerliche, feste Sorten wie Boskoop oder Elstar behalten beim Backen ihre Form und sorgen für die perfekte Balance zu den süßen Streuseln.</p>
+      </div>
+      <div class="tip-card reveal tilt">
+        <span class="icon-badge badge-brown badge-lg">
+          <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M4 9h16" stroke="#fff" stroke-width="1.6"/><path d="M8 3v4M16 3v4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </span>
+        <h3>Gut vorzubereiten</h3>
+        <p>Der Kuchen lässt sich hervorragend am Vortag backen – er schmeckt am nächsten Tag sogar noch aromatischer.</p>
+      </div>
+      <div class="tip-card reveal tilt">
+        <span class="icon-badge badge-gold badge-lg">
+          <svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="5" ry="8" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M12 4v16" stroke="#fff" stroke-width="1.4"/></svg>
+        </span>
+        <h3>Extra Crunch</h3>
+        <p>Ein paar gehackte Mandeln oder Walnüsse in den Streuseln geben zusätzlichen Biss und einen nussigen Geschmack.</p>
+      </div>
+      <div class="tip-card reveal tilt">
+        <span class="icon-badge badge-green badge-lg">
+          <svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="2" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M4 12h16" stroke="#fff" stroke-width="1.6"/><path d="M9 7V4h6v3" stroke="#fff" stroke-width="1.6" fill="none"/></svg>
+        </span>
+        <h3>Aufbewahrung</h3>
+        <p>Abgedeckt bei Zimmertemperatur bleibt der Kuchen 3–4 Tage frisch. Er lässt sich auch problemlos einfrieren.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <svg viewBox="0 0 24 24" class="footer-icon" aria-hidden="true"><path d="M12 20c-3.6 0-6.5-3.7-6.5-7.3 0-2.7 1.8-4.6 4-4.6.9 0 1.7.3 2.5.9.8-.6 1.6-.9 2.5-.9 2.2 0 4 1.9 4 4.6 0 3.6-2.9 7.3-6.5 7.3z" fill="var(--apple-red)"/></svg>
+  <p>Omas Apfelkuchen &middot; Mit Liebe gebacken</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
