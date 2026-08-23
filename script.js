@@ -1,7 +1,5 @@
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* ---------- Portionsrechner ---------- */
-
 const BASE_SERVINGS = 12;
 let servings = BASE_SERVINGS;
 
@@ -38,8 +36,6 @@ increaseBtn.addEventListener("click", () => {
   }
 });
 
-/* ---------- Navigation ---------- */
-
 document.querySelectorAll(".nav-links a").forEach((link) => {
   const href = link.getAttribute("href");
   if (!href || !href.startsWith("#")) return;
@@ -57,8 +53,6 @@ if (printBtn) {
   printBtn.addEventListener("click", () => window.print());
 }
 
-/* ---------- Scroll: Navbar-Schatten + Fortschrittsleiste ---------- */
-
 const navbar = document.getElementById("navbar");
 const progressBar = document.getElementById("progress-bar");
 
@@ -71,8 +65,6 @@ window.addEventListener("scroll", () => {
     progressBar.style.width = max > 0 ? (window.scrollY / max) * 100 + "%" : "0";
   }
 }, { passive: true });
-
-/* ---------- Scroll-Reveal ---------- */
 
 if ("IntersectionObserver" in window) {
   const revealObserver = new IntersectionObserver((entries) => {
@@ -89,8 +81,6 @@ if ("IntersectionObserver" in window) {
   document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
 }
 
-/* ---------- Galerie: 3D-Flip auch per Klick/Tastatur ---------- */
-
 document.querySelectorAll(".gallery-card").forEach((card) => {
   card.setAttribute("tabindex", "0");
   card.setAttribute("role", "button");
@@ -102,8 +92,6 @@ document.querySelectorAll(".gallery-card").forEach((card) => {
     }
   });
 });
-
-/* ---------- 3D-Tilt für Karten mit Glanzeffekt ---------- */
 
 if (!prefersReducedMotion) {
   document.querySelectorAll(".tilt").forEach((el) => {
@@ -121,8 +109,6 @@ if (!prefersReducedMotion) {
     });
   });
 }
-
-/* ---------- Hero: 3D-Neigung zur Mausposition ---------- */
 
 if (!prefersReducedMotion) {
   const scene = document.getElementById("hero-tilt");
@@ -149,8 +135,6 @@ if (!prefersReducedMotion) {
     })();
   }
 }
-
-/* ---------- Hero: fallende Blätter (Canvas-Partikel) ---------- */
 
 (function initParticles() {
   const canvas = document.getElementById("particles");
