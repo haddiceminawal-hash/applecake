@@ -26,5 +26,3 @@ python3 -m http.server 8000
 ## Technologien
 
 HTML · CSS · JavaScript
-
-> Mit KI-Unterstützung entwickelt – und Zeile für Zeile nachvollzogen.
